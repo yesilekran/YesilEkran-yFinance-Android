@@ -1,5 +1,8 @@
 # YeşilEkran-yFinance — Android APK (bilgisayar gerektirmez)
 
+Veri çekme kaynağı: yfinance (https://github.com/ranaroussi/yfinance)
+Yahoo Finance verileri bu açık kaynak proje esas alınarak çekilmektedir.
+
 Uygulamanın tamamı APK'nın içinde çalışır: arayüz, Pine Script ortamı ve veri köprüsü. Veri köprüsü
 (`yesilekran_server.py`, `data_bridge.py`) [Chaquopy](https://chaquo.com/chaquopy/) ile telefonda çalışır; Windows sürümüyle
 aynı koddur. Hesap, giriş veya ek Python paketi gerekmez. Veri çekme kaynağı [yfinance](https://github.com/ranaroussi/yfinance) projesidir;
