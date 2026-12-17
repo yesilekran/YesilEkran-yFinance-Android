@@ -3,6 +3,8 @@
 Veri çekme kaynağı: yfinance (https://github.com/ranaroussi/yfinance)
 Yahoo Finance verileri bu açık kaynak proje esas alınarak çekilmektedir.
 
+**Sorumluluk Reddi:** Bu uygulama yalnızca kişisel kullanım ve eğitim amaçlıdır. Yahoo, kripto borsaları veya Borsa İstanbul ile bir ilişkisi ya da onayı yoktur. Veriler ilgili borsa ve veri sağlayıcılarına aittir; ticari kullanım için izin gerekebilir. Uygulama yatırım tavsiyesi vermez.
+
 Uygulamanın tamamı APK'nın içinde çalışır: arayüz, Pine Script ortamı ve veri köprüsü. Veri köprüsü
 (`yesilekran_server.py`, `data_bridge.py`) [Chaquopy](https://chaquo.com/chaquopy/) ile telefonda çalışır; Windows sürümüyle
 aynı koddur. Hesap, giriş veya ek Python paketi gerekmez. Veri çekme kaynağı [yfinance](https://github.com/ranaroussi/yfinance) projesidir;
