@@ -10,6 +10,8 @@ Uygulamanın tamamı APK'nın içinde çalışır: arayüz, Pine Script ortamı 
 aynı koddur. Hesap, giriş veya ek Python paketi gerekmez. Veri çekme kaynağı [yfinance](https://github.com/ranaroussi/yfinance) projesidir;
 Yahoo Finance (BIST ~15 dk gecikmeli, dünya piyasaları), Binance, Coinbase, Bybit, OKX (kripto, gerçek zamanlı). Ayrıntı için Windows README'sine bakın.
 
+<img width="2400" height="3240" alt="Android" src="https://github.com/user-attachments/assets/75a38c8c-ece2-4577-baf1-05cc7b0fe02f" />
+
 ## APK'yı derleme
 1. Bu klasörün **içeriğini** GitHub'da yeni bir depoya yükleyin (`.github`, `android`, `scripts`, `source` kökte olmalı).
 2. Depoda **Actions → APK Derle → Run workflow** (veya `main` dalına push).
