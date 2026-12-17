@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'com.chaquo.python'
+}
+
+android {
+    namespace 'com.yesilekran.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.yesilekran.app"
+        minSdk 24
+        targetSdk 34
+        def appVer = (project.findProperty('appVersionCode') ?: '1').toString()
+        versionCode = appVer.toInteger()
+        versionName = "1.0." + appVer
+
+        // Python 3.11: 32 bit (armeabi-v7a) dahil çoğu telefonu destekler
+        ndk { abiFilters "arm64-v8a", "armeabi-v7a" }
+
+        python {
+            version "3.11"
+            // Ek Python paketi gerekmez: veri köprüsü (data_bridge.py) yalnızca standart kütüphane kullanır
+        }
+    }
+
+    buildTypes {
+        release { minifyEnabled false }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.webkit:webkit:1.11.0'
+}
