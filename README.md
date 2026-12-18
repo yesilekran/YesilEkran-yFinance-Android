@@ -1,3 +1,5 @@
+TradingView alternatifi: Borsa İstanbul için canlı veri, gelişmiş grafikler ve indikatör tarayıcı. BIST hisselerini takip edin, indikatörlerinizi çalıştırın, tek tıkla tüm piyasayı tarayın.
+
 # YeşilEkran-yFinance — Android APK (bilgisayar gerektirmez)
 
 Veri çekme kaynağı: yfinance (https://github.com/ranaroussi/yfinance)
